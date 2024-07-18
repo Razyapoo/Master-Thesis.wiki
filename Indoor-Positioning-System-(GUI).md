@@ -7,7 +7,7 @@ This is a main GUI of our system, which facilitates user interaction with variou
 - Exports data, e.g., for model training, but not restricted to it
 - Loads / Plays / Pauses / Seeks data streams
 
-![IndoorPositioningSystem](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/main_window_gui.png)
+![IndoorPositioningSystem](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/main_window_gui.png)
 
 The application is built using the Qt 6.6.1 framework.
 
@@ -60,7 +60,7 @@ To install the Main GUI application, follow these steps:
 
 2. **Navigate to the "File" in the top menu:**
 
-    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/options.png)
+    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/options.png)
 
 - This will provide you with four different options:
     - **"Open video and UWB data":** Select the folder with the video and UWB data as a single project / folder, which corresponds to the Experiment folder. The sample experiments are located at [Data for Indoor Positioning System (GUI)](https://github.com/Razyapoo/Master-Thesis/tree/main/Data%20for%20Indoor%20Positioning%20System%20(GUI)).
@@ -72,4 +72,4 @@ To install the Main GUI application, follow these steps:
     - The GUI will require you to enter the anchors' positions
     - These positions can be found in the description in [Data for Indoor Positioning System (GUI)](https://github.com/Razyapoo/Master-Thesis/tree/main/Data%20for%20Indoor%20Positioning%20System%20(GUI)).
 
-    ![Input for anchors' positions](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/options.png)
+    ![Input for anchors' positions](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/options.png)
