@@ -108,6 +108,6 @@ To install the Main GUI application, follow these steps:
     5. Assign each period with corresponding ground truth distance
     6. Calculate the polynomial regression to correct distance measurements for the entire range of tag-anchor pair
     7. Export data for the selected tag-anchor pair
-    8. Useful for selecting representative standing periods, reducing export time for machine learning training.
+    8. By selecting representatives of standing periods, it helps to reduce data export time and collect more distinc coordinates for machine learning training.
 
 6. Description of other functionality will be added soon.
