@@ -59,10 +59,10 @@ To install the Main GUI application, follow these steps:
    - Run the executable `./IndoorPositioningSystem`.
 
 2. **Navigate to the "File" in the top menu:**
-
+![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/options.png)
     This will provide you with four different options:
     - **"Open video and UWB data":** select the folder with the video and UWB data as a single project
-    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/main_window_gui.png)
+    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/open_video_plus_uwb.png)
     - **"Load pixel to real model params":** select the folder with the parameters for the Pixel-To-Real model.
     ![Select the folder with ](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/load_model.png)
     - **"Load camera intrinsic params":** select the folder with the intrinsic parameters for the camera.
@@ -70,6 +70,6 @@ To install the Main GUI application, follow these steps:
     - **"Load human detection model weights":** select the folder with the weights for the human detection model.
     ![Select the folder with ](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/load_weights.png)
 
-4. 
+4. "After
 
 
