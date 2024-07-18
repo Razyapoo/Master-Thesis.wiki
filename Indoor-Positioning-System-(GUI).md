@@ -63,33 +63,11 @@ To install the Main GUI application, follow these steps:
     ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/options.png)
 
 - This will provide you with four different options:
-    - **"Open video and UWB data":** Select the folder with the video and UWB data as a single project / folder. The folder corresponds to the Experiment folder. The sample experiments are located at Data for Indoor Positioning System (GUI)
+    - **"Open video and UWB data":** Select the folder with the video and UWB data as a single project / folder. The folder corresponds to the Experiment folder. The sample experiments are located at [Data for Indoor Positioning System (GUI)](https://github.com/Razyapoo/Master-Thesis/tree/main/Data%20for%20Indoor%20Positioning%20System%20(GUI)).
     - **"Load pixel to real model params":** Select the folder with the parameters for the Pixel-To-Real model.
     - **"Load camera intrinsic params":** Select the folder with the intrinsic parameters for the camera.
     - **"Load human detection model weights":** Select the folder with the weights (both .weights and .cfg together as a single folder) for the human detection model.
 
 2. **After the video and UWB are chosen:**
     - The GUI will require you to enter the anchors' positions
-    - These positions can be found in the description fo the corresponding Experiment.
-
-
-
-
-## Usage
-
-1. **Open the Indoor Positioning System application:**
-   - Run the executable `./IndoorPositioningSystem`.
-
-2. **Navigate to the "File" in the top menu:**
-
-    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/options.png)
-
-    This will provide you with four different options:
-    - **"Open video and UWB data":** Select the folder with the video and UWB data as a single project/folder. The folder corresponds to the Experiment folder. The sample experiments are located at `[Data for Indoor Positioning System (GUI)](https://github.com/Razyapoo/Master-Thesis/tree/main/Data%20for%20Indoor%20Positioning%20System%20(GUI))`.
-    - **"Load pixel to real model params":** Select the folder with the parameters for the Pixel-To-Real model.
-    - **"Load camera intrinsic params":** Select the folder with the intrinsic parameters for the camera.
-    - **"Load human detection model weights":** Select the folder with the weights (both .weights and .cfg together as a single folder) for the human detection model.
-
-3. **After the video and UWB are chosen:**
-    - The GUI will require you to enter the anchors' positions.
-    - These positions can be found in the description of .
+    - These positions can be found in the description of the corresponding Experiment.
