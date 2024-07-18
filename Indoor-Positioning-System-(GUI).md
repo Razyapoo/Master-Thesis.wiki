@@ -110,4 +110,4 @@ To install the Main GUI application, follow these steps:
     7. Export data for the selected tag-anchor pair
     8. By selecting representatives of standing periods, it helps to reduce data export time and collect more distinc coordinates for machine learning training.
 
-6. Description of other functionality will be added soon.
+6. Description of other functionalities will be added soon.
