@@ -1,5 +1,3 @@
-# Indoor Positioning System GUI
-
 ## Overview
 
 This is a main GUI of our system, which facilitates user interaction with various features and functionalities, as follows:
