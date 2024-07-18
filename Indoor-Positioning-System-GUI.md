@@ -56,7 +56,7 @@ To install the Main GUI application, follow these steps:
 ## Usage
 
 1. **Open the Indoor Positioning System application:**
-   - Run the executable `./MainGUI`.
+   - Run the executable `./IndoorPositioningSystem`.
 
 2. **Navigate to the "File" in the top menu:**
    
