@@ -68,8 +68,17 @@ To install the Main GUI application, follow these steps:
     - **"Load camera intrinsic params":** Select the folder with the intrinsic parameters for the camera.
     - **"Load human detection model weights":** Select the folder with the weights (both .weights and .cfg together as a single folder) for the human detection model.
 
-2. **After the video and UWB are chosen:**
+3. **Enter the anchors' positions:**
+    
+    ![Input for anchors' positions](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/anchors_input.png)
+
     - The GUI will require you to enter the anchors' positions
     - These positions can be found in the description in [Data for Indoor Positioning System (GUI)](https://github.com/Razyapoo/Master-Thesis/tree/main/Data%20for%20Indoor%20Positioning%20System%20(GUI)).
+    - The GUI requires to set the **origin** anchor, which represents the origin of the UWB coordinate system. This allows to extend the UWB coordinate system to match the actual size of the environmental area.
+    - It is possible to add as many anchors as you wish. 
+    - It is **allowed to overwrite** an already existing anchor by writing its ID again with new coordinates.
+    - Once all positions of anchors are entered, it is possible to close the input window by pressing "**Finish adding**". After this the GUI will start playing the data stream.
 
-    ![Input for anchors' positions](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/options.png)
+4.
+
+5. Description of other dunctionality will be added soon.
