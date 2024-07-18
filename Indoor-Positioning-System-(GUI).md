@@ -79,6 +79,35 @@ To install the Main GUI application, follow these steps:
     - It is **allowed to overwrite** an already existing anchor by writing its ID again with new coordinates.
     - Once all positions of anchors are entered, it is possible to close the input window by pressing "**Finish adding**". After this the GUI will start playing the data stream.
 
-4.
+4. **Main view of the GUI:**
 
-5. Description of other dunctionality will be added soon.
+    ![Main view](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/main_view.png)
+
+    - **Area 1**: represents the stream of video data, consisting of Frame ID and its timestamp
+    - **Area 2**: represents the UWB data stream. Both Video and UWB streams are synchronized using the closest timestamps.
+    - **Area 3**: dedicated to the UWB data. It allows for correcting the data by analyzing them and showing the estimated UWB coordinates.
+    - **Area 4**: intended to run Pixel-to-Real and Optical methods and show their results.
+    - **Area 5**: responsible for exporting the data. Note that this export process is very time-consuming. There is another option to export the data, which can be performed in the Data Analysis window.
+
+5. **Data Analysis:**
+
+    ![Main view](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Documentation/Images%20for%20wiki/data_analysis.png)
+
+    - Allows to correct the descripancies in UWB distance measurements
+    - First, the time rage should be set
+    - Then, the pair of interest (tag and anchor) should be selected
+    - **IMPORTANT:** this analysis is intended only for tags, and only in pair with one anchor
+    - This allows for more detailed examination of measurements
+
+    The main process of analysis:
+        
+    1. Set the time range of interest 
+    2. Select a tag and an anchor pair 
+    3. Split the dataset by window (rolling deviation)
+    4. Set a threshold to identify standing periods
+    5. Assign each period with corresponding ground truth distance
+    6. Calculate the polynomial regression to correct distance measurements for the entire range of tag-anchor pair
+    7. Export data for the selected tag-anchor pair
+    8. Useful for selecting representative standing periods, reducing export time for machine learning training.
+
+6. Description of other functionality will be added soon.
