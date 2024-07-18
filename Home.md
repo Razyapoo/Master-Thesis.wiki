@@ -4,7 +4,7 @@ Welcome to the project's documentation. This wiki contains information and manua
 
 ## Applications
 
-- [Indoor Positioning System (GUI)](Main-GUI)
+- [Indoor Positioning System (GUI)](Indoor Positioning System (GUI))
 - [Camera Intrinsic Calibration](Camera-Intrinsic-Calibration)
 - [Server](Multithreaded-Server)
 - [PixelToReal model (xGBoost)](xGBoost-Training)
