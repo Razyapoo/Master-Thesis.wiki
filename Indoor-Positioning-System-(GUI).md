@@ -7,7 +7,7 @@ This is a main GUI of our system, which facilitates user interaction with variou
 - Exports data, e.g., for model training, but not restricted to it
 - Loads / Plays / Pauses / Seeks data streams
 
-![IndoorPositioningSystem](Images for wiki/main_window_gui.png)
+![IndoorPositioningSystem](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/main_window_gui.png)
 
 The application is built using the Qt 6.6.1 framework.
 
