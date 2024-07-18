@@ -29,7 +29,7 @@ To install the Main GUI application, follow these steps:
    git clone https://github.com/Razyapoo/Master-Thesis.git
 2. **Navigate to the `IndoorPositioningSystem` directory:**
 ```sh
-   cd Master-Thesis/IndoorPositioningSystem/
+   cd Master-Thesis/Implementation/IndoorPositioningSystem/
    ```
 3. **Install the required dependencies:**
    - **Install XGBoost:**
@@ -46,7 +46,7 @@ To install the Main GUI application, follow these steps:
 
 4. **Build and run the application:**
 ```sh
-   cd IndoorPositioningSystem # enter the main folder of the application
+   cd Implementation/IndoorPositioningSystem # enter the main folder of the application
    mkdir build && cd build
    cmake ..
    make
@@ -59,8 +59,17 @@ To install the Main GUI application, follow these steps:
    - Run the executable `./IndoorPositioningSystem`.
 
 2. **Navigate to the "File" in the top menu:**
-   
 
-3. **Follow on-screen instructions:**
+    This will provide you with four different options:
+    - **"Open video and UWB data":** select the folder with the video and UWB data as a single project
+    ![Select the folder with video and UWB data](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/main_window_gui.png)
+    - **"Load pixel to real model params":** select the folder with the parameters for the Pixel-To-Real model.
+    ![Select the folder with ](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/load_model.png)
+    - **"Load camera intrinsic params":** select the folder with the intrinsic parameters for the camera.
+    ![Select the folder with ](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/load_cam_params.png)
+    - **"Load human detection model weights":** select the folder with the weights for the human detection model.
+    ![Select the folder with ](https://github.com/Razyapoo/Master-Thesis/blob/main/Archive/Images%20for%20wiki/load_weights.png)
+
+4. 
 
 
